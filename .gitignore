@@ -1,0 +1,43 @@
+# 此 kit 只放文字（md / 腳本）。所有大二進位與產出物一律不進版控。
+# 音檔 / 影片 / 圖
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.mp4
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+# 字型 / 文件產出
+*.otf
+*.ttf
+*.ttc
+*.woff*
+*.pdf
+*.docx
+*.pptx
+*.key
+# 影片/語音專案產出
+renders/
+output/
+voices/
+*.srt
+.thumbnails/
+# 環境 / 暫存
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+download.html
+.DS_Store
+*.icloud
+# 金鑰（保險）
+*service-account*.json
+*-key.json
+*.pem
